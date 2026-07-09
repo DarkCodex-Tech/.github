@@ -27,6 +27,53 @@ an affordable, performance-focused alternative to enterprise providers.
 
 ---
 
+## Our Products
+
+Live social streaming platforms — each with a backend, Flutter app, and admin control panel.
+
+<table>
+  <tr>
+    <td width="170" align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/DarkCodex-Tech/.github/main/profile/assets/mickylive.png" width="130" alt="Mickey Live"><br>
+      <b>Mickey&nbsp;Live</b>
+    </td>
+    <td valign="middle">
+      Live audio &amp; video streaming platform.<br><br>
+      <a href="https://github.com/DarkCodex-Tech/mickylive-backend"><img src="https://img.shields.io/badge/Backend-6D28D9?style=flat-square&logo=nestjs&logoColor=white" alt="Backend"></a>
+      <a href="https://github.com/DarkCodex-Tech/mickylive-flutter"><img src="https://img.shields.io/badge/Flutter_App-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter App"></a>
+      <a href="https://github.com/DarkCodex-Tech/mickylive-control_panel"><img src="https://img.shields.io/badge/Control_Panel-1F2937?style=flat-square&logo=react&logoColor=61DAFB" alt="Control Panel"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="170" align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/DarkCodex-Tech/.github/main/profile/assets/yoolive.png" width="130" alt="Yoo Live"><br>
+      <b>Yoo&nbsp;Live</b>
+    </td>
+    <td valign="middle">
+      Live audio &amp; video streaming platform.<br><br>
+      <a href="https://github.com/DarkCodex-Tech/yoolive-backend"><img src="https://img.shields.io/badge/Backend-6D28D9?style=flat-square&logo=nestjs&logoColor=white" alt="Backend"></a>
+      <a href="https://github.com/DarkCodex-Tech/yoolive-flutter"><img src="https://img.shields.io/badge/Flutter_App-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter App"></a>
+      <a href="https://github.com/DarkCodex-Tech/yoolive-control_panel"><img src="https://img.shields.io/badge/Control_Panel-1F2937?style=flat-square&logo=react&logoColor=61DAFB" alt="Control Panel"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="170" align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/DarkCodex-Tech/.github/main/profile/assets/dhakalive.png" width="130" alt="Dhaka Live"><br>
+      <b>Dhaka&nbsp;Live</b>
+    </td>
+    <td valign="middle">
+      Live audio &amp; video streaming platform.<br><br>
+      <a href="https://github.com/DarkCodex-Tech/dhakalive-backend"><img src="https://img.shields.io/badge/Backend-6D28D9?style=flat-square&logo=nestjs&logoColor=white" alt="Backend"></a>
+      <a href="https://github.com/DarkCodex-Tech/dhakalive-flutter"><img src="https://img.shields.io/badge/Flutter_App-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter App"></a>
+      <a href="https://github.com/DarkCodex-Tech/dhakalive-control_panel"><img src="https://img.shields.io/badge/Control_Panel-1F2937?style=flat-square&logo=react&logoColor=61DAFB" alt="Control Panel"></a>
+    </td>
+  </tr>
+</table>
+
+> ℹ️ Product repositories are private — links open for organization members only.
+
+---
+
 ## By the numbers
 
 <div align="center">
